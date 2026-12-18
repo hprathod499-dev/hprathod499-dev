@@ -1,0 +1,22 @@
+# Hi, I'm Harshvardhan Rathod P. 👋
+
+**Independent software developer** from Dhari, Gujarat, India.
+I build free Windows typing tools that let you type in English and get your own language, plus small Windows apps that save time every day.
+
+🌐 **Portfolio:** [developer.nokribook.in](https://developer.nokribook.in)
+💼 **LinkedIn:** [linkedin.com/in/harshvardhanrathod](https://www.linkedin.com/in/harshvardhanrathod/)
+✉️ **Email:** hprathod499@gmail.com
+
+## My apps on the Microsoft Store
+
+| App | What it does |
+|---|---|
+| [Gujarati Typing Tool](https://apps.microsoft.com/detail/9pftflhhv8p0) | Type in English, get Gujarati (ગુજરાતી) |
+| [Hindi Typing Tool](https://apps.microsoft.com/detail/9p80l5hw8djf) | Type in English, get Hindi (हिन्दी) |
+| [Marathi Typing Tool](https://apps.microsoft.com/detail/9mt357fnt0bc) | Type in English, get Marathi (मराठी) |
+| [Bengali Typing Tool](https://apps.microsoft.com/detail/9p099vw417xk) | Type in English, get Bengali (বাংলা) |
+| [Tamil Typing Tool](https://apps.microsoft.com/detail/9p4r8w5v83z7) | Type in English, get Tamil (தமிழ்) |
+| [Kannada Typing Tool](https://apps.microsoft.com/detail/9mxknz6vd4ps) | Type in English, get Kannada (ಕನ್ನಡ) |
+| [Quick Finds](https://apps.microsoft.com/detail/9npqwkqxckxr) | Fast search for files and apps on your PC |
+
+All apps are free and built, tested and published by me.
