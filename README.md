@@ -1,7 +1,7 @@
 # Hi, I'm Harshvardhan Rathod P. 👋
 
 **Independent software developer** from Dhari, Gujarat, India.
-I build free Windows typing tools that let you type in English and get your own language, plus small Windows apps that save time every day.
+I build free Windows typing tools that let you type in English and get your own language, plus small Windows and Mac apps that save time every day.
 
 🌐 **Portfolio:** [developer.nokribook.in](https://developer.nokribook.in)
 💼 **LinkedIn:** [linkedin.com/in/harshvardhanrathod](https://www.linkedin.com/in/harshvardhanrathod/)
@@ -18,5 +18,11 @@ I build free Windows typing tools that let you type in English and get your own 
 | [Tamil Typing Tool](https://apps.microsoft.com/detail/9p4r8w5v83z7) | Type in English, get Tamil (தமிழ்) |
 | [Kannada Typing Tool](https://apps.microsoft.com/detail/9mxknz6vd4ps) | Type in English, get Kannada (ಕನ್ನಡ) |
 | [Quick Finds](https://apps.microsoft.com/detail/9npqwkqxckxr) | Fast search for files and apps on your PC |
+
+## My Mac app
+
+| App | What it does |
+|---|---|
+| [Folders](https://github.com/hprathod499-dev/folders) | A free file manager for Mac that works the way PC users expect: This Mac, tabs, right-click menu, cut/copy/paste and undo · [Download](https://github.com/hprathod499-dev/folders/releases/latest/download/Folders.dmg) |
 
 All apps are free and built, tested and published by me.
