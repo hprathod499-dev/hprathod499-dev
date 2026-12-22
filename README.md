@@ -17,6 +17,8 @@ I build free Windows typing tools that let you type in English and get your own 
 | [Bengali Typing Tool](https://apps.microsoft.com/detail/9p099vw417xk) | Type in English, get Bengali (বাংলা) |
 | [Tamil Typing Tool](https://apps.microsoft.com/detail/9p4r8w5v83z7) | Type in English, get Tamil (தமிழ்) |
 | [Kannada Typing Tool](https://apps.microsoft.com/detail/9mxknz6vd4ps) | Type in English, get Kannada (ಕನ್ನಡ) |
+| [Telugu Typing Tool](https://apps.microsoft.com/detail/9nng0zm578zf) | Type in English, get Telugu (తెలుగు) |
+| [Punjabi Typing Tool](https://apps.microsoft.com/detail/9pdg68tvqv8h) | Type in English, get Punjabi (ਪੰਜਾਬੀ) |
 | [Quick Finds](https://apps.microsoft.com/detail/9npqwkqxckxr) | Fast search for files and apps on your PC |
 
 ## My Mac app
