@@ -19,7 +19,14 @@ I build free Windows typing tools that let you type in English and get your own 
 | [Kannada Typing Tool](https://apps.microsoft.com/detail/9mxknz6vd4ps) | Type in English, get Kannada (ಕನ್ನಡ) |
 | [Telugu Typing Tool](https://apps.microsoft.com/detail/9nng0zm578zf) | Type in English, get Telugu (తెలుగు) |
 | [Punjabi Typing Tool](https://apps.microsoft.com/detail/9pdg68tvqv8h) | Type in English, get Punjabi (ਪੰਜਾਬੀ) |
+| [Malayalam Typing Tool](https://apps.microsoft.com/detail/9pnx3x2tmh5d) | Type in English, get Malayalam (മലയാളം) |
 | [Quick Finds](https://apps.microsoft.com/detail/9npqwkqxckxr) | Fast search for files and apps on your PC |
+
+## Type online in 22 Indian languages
+
+Free typing pages that work in the browser, with nothing to install:
+
+[Assamese](https://assamese.nokribook.in/) · [Bengali](https://bengali.nokribook.in/) · [Bodo](https://bodo.nokribook.in/) · [Dogri](https://dogri.nokribook.in/) · [Gujarati](https://gujarati.nokribook.in/) · [Hindi](https://hindi.nokribook.in/) · [Kannada](https://kannada.nokribook.in/) · [Kashmiri](https://kashmiri.nokribook.in/) · [Konkani](https://konkani.nokribook.in/) · [Maithili](https://maithili.nokribook.in/) · [Malayalam](https://malayalam.nokribook.in/) · [Manipuri](https://manipuri.nokribook.in/) · [Marathi](https://marathi.nokribook.in/) · [Nepali](https://nepali.nokribook.in/) · [Odia](https://odia.nokribook.in/) · [Punjabi](https://punjabi.nokribook.in/) · [Sanskrit](https://sanskrit.nokribook.in/) · [Santali](https://santali.nokribook.in/) · [Sindhi](https://sindhi.nokribook.in/) · [Tamil](https://tamil.nokribook.in/) · [Telugu](https://telugu.nokribook.in/) · [Urdu](https://urdu.nokribook.in/)
 
 ## My Mac app
 
