@@ -3,6 +3,8 @@
 **Independent software developer** from Dhari, Gujarat, India.
 I build free Windows typing tools that let you type in English and get your own language, plus small Windows and Mac apps that save time every day.
 
+All 22 typing tools are live, one for every scheduled language of India. As far as I know, I am the first individual developer in India to publish a separate Windows typing app for each of the 22 scheduled languages.
+
 🌐 **Portfolio:** [developer.nokribook.in](https://developer.nokribook.in)
 💼 **LinkedIn:** [linkedin.com/in/harshvardhanrathod](https://www.linkedin.com/in/harshvardhanrathod/)
 ✉️ **Email:** hprathod499@gmail.com
@@ -20,6 +22,19 @@ I build free Windows typing tools that let you type in English and get your own 
 | [Telugu Typing Tool](https://apps.microsoft.com/detail/9nng0zm578zf) | Type in English, get Telugu (తెలుగు) |
 | [Punjabi Typing Tool](https://apps.microsoft.com/detail/9pdg68tvqv8h) | Type in English, get Punjabi (ਪੰਜਾਬੀ) |
 | [Malayalam Typing Tool](https://apps.microsoft.com/detail/9pnx3x2tmh5d) | Type in English, get Malayalam (മലയാളം) |
+| [Assamese Typing Tool](https://apps.microsoft.com/detail/9npt8t6zshsg) | Type in English, get Assamese (অসমীয়া) |
+| [Bodo Typing Tool](https://apps.microsoft.com/detail/9p57k9k1qmpc) | Type in English, get Bodo (बर') |
+| [Dogri Typing Tool](https://apps.microsoft.com/detail/9plnbc6scpqt) | Type in English, get Dogri (डोगरी) |
+| [Kashmiri Typing Tool](https://apps.microsoft.com/detail/9mtsnx0mn4fm) | Type in English, get Kashmiri (كٲشُر) |
+| [Konkani Typing Tool](https://apps.microsoft.com/detail/9pk1v2t01d8d) | Type in English, get Konkani (कोंकणी) |
+| [Maithili Typing Tool](https://apps.microsoft.com/detail/9p8f30km16w7) | Type in English, get Maithili (मैथिली) |
+| [Manipuri Typing Tool](https://apps.microsoft.com/detail/9p3rf1fnvnh4) | Type in English, get Manipuri (ꯃꯩꯇꯩꯂꯣꯟ) |
+| [Nepali Typing Tool](https://apps.microsoft.com/detail/9nmjl9s1063z) | Type in English, get Nepali (नेपाली) |
+| [Odia Typing Tool](https://apps.microsoft.com/detail/9nq1qqmm2wvm) | Type in English, get Odia (ଓଡ଼ିଆ) |
+| [Sanskrit Typing Tool](https://apps.microsoft.com/detail/9php5scx560t) | Type in English, get Sanskrit (संस्कृतम्) |
+| [Santali Typing Tool](https://apps.microsoft.com/detail/9pdmghtfhvhx) | Type in English, get Santali (ᱥᱟᱱᱛᱟᱲᱤ) |
+| [Sindhi Typing Tool](https://apps.microsoft.com/detail/9ngffgvmcb4v) | Type in English, get Sindhi (سنڌي) |
+| [Urdu Typing Tool](https://apps.microsoft.com/detail/9pm0sqgnx63v) | Type in English, get Urdu (اردو) |
 | [Quick Finds](https://apps.microsoft.com/detail/9npqwkqxckxr) | Fast search for files and apps on your PC |
 
 ## Type online in 22 Indian languages
